@@ -1,0 +1,16 @@
+.btn{
+    height:100px;
+    width:100px;
+    border-radius:50%;
+    margin:10px;
+}
+.count{
+    width:100px;
+    background:gray;
+    padding:10px;
+    font-size:30px;
+    font-weight:bold;
+    border-radius:10px;
+    margin:auto;
+    margin-bottom: 30px;
+}
